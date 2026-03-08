@@ -1,7 +1,6 @@
-# Read Me First
-The following was discovered as part of building this project:
+### Spring Reactive Ecommerce
 
-* The original package name 'ecommerce-webflux.ecom' is invalid and this project uses 'ecommerce_webflux.ecom' instead.
+# Read Me First
 
 # Getting Started
 
@@ -27,5 +26,4 @@ While most of the inheritance is fine, it also inherits unwanted elements like `
 To prevent this, the project POM contains empty overrides for these elements.
 If you manually switch to a different parent and actually want the inheritance, you need to remove those overrides.
 
-### Spring Reactive Ecommerce
 
